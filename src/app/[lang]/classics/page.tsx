@@ -244,6 +244,16 @@ export default async function ClassicsPage({
           {locale === "zh-CN" ? "还没有基础工具？先看居家调酒入门指南 →" : "New to the tools? Read the home bartending guide →"}
         </Link>
       </p>
+
+      <p className="mt-4 text-sm text-muted-foreground">
+        <Link href={`/${locale}/spritz`} className="text-brand-amber underline-offset-4 hover:underline">
+          {locale === "zh-CN" ? "斯普利茨鸡尾酒 →" : "Spritz cocktails →"}
+        </Link>
+        {" · "}
+        <Link href={`/${locale}/non-alcoholic`} className="text-brand-amber underline-offset-4 hover:underline">
+          {locale === "zh-CN" ? "零酒精鸡尾酒 →" : "Non-alcoholic cocktails →"}
+        </Link>
+      </p>
     </div>
   );
 }
