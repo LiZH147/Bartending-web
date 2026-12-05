@@ -15,6 +15,12 @@ export function Footer() {
           <Link href={`/${locale}/classics`} className="transition-colors hover:text-brand-amber">
             {t("nav.classics")}
           </Link>
+          <Link href={`/${locale}/spritz`} className="transition-colors hover:text-brand-amber">
+            {t("nav.spritz")}
+          </Link>
+          <Link href={`/${locale}/non-alcoholic`} className="transition-colors hover:text-brand-amber">
+            {t("nav.nonAlcoholic")}
+          </Link>
           <Link href={`/${locale}/guide`} className="transition-colors hover:text-brand-amber">
             {t("nav.guide")}
           </Link>

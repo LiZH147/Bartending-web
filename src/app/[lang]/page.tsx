@@ -67,12 +67,24 @@ export default async function HomePage({
         title={locale === "zh-CN" ? "热门经典鸡尾酒" : "Popular classic cocktails"}
         items={items}
       />
-      <div className="container -mt-8 pb-16">
+      <div className="container -mt-8 flex flex-wrap gap-3 pb-16">
         <Link
           href={`/${lang}/classics`}
           className="inline-flex items-center gap-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 px-5 py-2.5 text-sm text-brand-amber transition-colors hover:bg-brand-amber/20"
         >
           {locale === "zh-CN" ? "查看全部经典配方 →" : "Browse all classic recipes →"}
+        </Link>
+        <Link
+          href={`/${lang}/spritz`}
+          className="inline-flex items-center gap-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 px-5 py-2.5 text-sm text-brand-amber transition-colors hover:bg-brand-amber/20"
+        >
+          {locale === "zh-CN" ? "斯普利茨鸡尾酒 →" : "Spritz cocktails →"}
+        </Link>
+        <Link
+          href={`/${lang}/non-alcoholic`}
+          className="inline-flex items-center gap-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 px-5 py-2.5 text-sm text-brand-amber transition-colors hover:bg-brand-amber/20"
+        >
+          {locale === "zh-CN" ? "零酒精鸡尾酒 →" : "Non-alcoholic cocktails →"}
         </Link>
       </div>
     </>

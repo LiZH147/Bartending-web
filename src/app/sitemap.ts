@@ -51,6 +51,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
 
     entries.push({
+      url: `${SITE_URL}/${lang}/spritz`,
+      lastModified: newestRecipe,
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: alternates("/spritz"),
+    });
+
+    entries.push({
+      url: `${SITE_URL}/${lang}/non-alcoholic`,
+      lastModified: newestRecipe,
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: alternates("/non-alcoholic"),
+    });
+
+    entries.push({
       url: `${SITE_URL}/${lang}/guide`,
       lastModified: newestRecipe,
       changeFrequency: "monthly",
